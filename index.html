@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delivery Local Food | Local food from Timor-Leste</title>
+  <meta name="description" content="Delivery Local Food sells and delivers local food from Timor-Leste: coffee, rice, corn, honey, spices and more, sourced from local farmers.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Inline icon sprite (line icons, 1.5px stroke) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-basket" viewBox="0 0 24 24"><path d="M5 10l3-6M19 10l-3-6M3 10h18l-1.6 8.1A2 2 0 0 1 17.4 20H6.6a2 2 0 0 1-2-1.9L3 10zM9 14v2M15 14v2M12 14v2"/></symbol>
+      <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19c0-8 5-14 15-15-1 10-7 15-15 15zM5 19l7-7"/></symbol>
+      <symbol id="i-truck" viewBox="0 0 24 24"><path d="M3 6h11v10H3zM14 10h4l3 3v3h-7M7.5 19a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zM17.5 19a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6l8-3zM9 12l2 2 4-4"/></symbol>
+      <symbol id="i-users" viewBox="0 0 24 24"><path d="M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM2 21v-1a6 6 0 0 1 12 0v1M16 3.5a4 4 0 0 1 0 7.5M22 21v-1a6 6 0 0 0-4-5.6"/></symbol>
+      <symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h2l2.4 11.2A2 2 0 0 0 9.4 17h8.2a2 2 0 0 0 2-1.6L21 8H6.2M10 21a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM18 21a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 6h18v12H3zM3 7l9 6 9-6"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12zM12 11.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 7v5l3 2"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+      <symbol id="i-coffee" viewBox="0 0 24 24"><path d="M4 9h13v5a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6V9zM17 11h1.5a2.5 2.5 0 0 1 0 5H17M8 3v3M12 3v3"/></symbol>
+      <symbol id="i-grain" viewBox="0 0 24 24"><path d="M12 21V8M12 8c-2-1-3-3-3-5 2 0 3 2 3 5zM12 8c2-1 3-3 3-5-2 0-3 2-3 5zM12 13c-2.5-.5-4-2.5-4-4.5 2.5.3 4 2 4 4.5zM12 13c2.5-.5 4-2.5 4-4.5-2.5.3-4 2-4 4.5zM12 18c-2.5-.5-4-2.5-4-4.5 2.5.3 4 2 4 4.5zM12 18c2.5-.5 4-2.5 4-4.5-2.5.3-4 2-4 4.5z"/></symbol>
+      <symbol id="i-jar" viewBox="0 0 24 24"><path d="M8 3h8v3H8zM7 6h10l1 3v9a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V9l1-3zM6 12h12"/></symbol>
+      <symbol id="i-root" viewBox="0 0 24 24"><path d="M14 4l-1 4M17 5l-3 3M19 8l-4 1M14 8c-4 0-9 5-10 12 7-1 12-6 12-10l-2-2zM8 14l2 2M10 11l2 2"/></symbol>
+      <symbol id="i-fish" viewBox="0 0 24 24"><path d="M3 12c3-4 7-6 11-6 3 0 5 2 7 6-2 4-4 6-7 6-4 0-8-2-11-6zM3 12l-1-3M3 12l-1 3M16 11h.01"/></symbol>
+      <symbol id="i-pepper" viewBox="0 0 24 24"><path d="M15 5c0-1 1-2 2-2M14 6c3-1 6 1 6 4 0 6-8 11-15 11 4-3 5-7 5-11 0-2 2-4 4-4z"/></symbol>
+      <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></symbol>
+      <symbol id="i-instagram" viewBox="0 0 24 24"><path d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4zM12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM17.5 6.5h.01"/></symbol>
+      <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7L4 20zM9 9c0 3 3 6 6 6l1-1.5-2-1-1 1c-1-.5-2-1.5-2.5-2.5l1-1-1-2L9 9z"/></symbol>
+    </defs>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- 1. Navbar / header -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a class="logo" href="#home" aria-label="Delivery Local Food, home">
+        <span class="logo__mark"><svg class="icon"><use href="#i-basket"/></svg></span>
+        <span class="logo__text">
+          <span class="logo__name">Delivery <em>Local Food</em></span>
+          <span class="logo__tag">From Timor-Leste</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Main">
+        <ul class="nav__list">
+          <li><a class="nav__link is-active" href="#home">Home</a></li>
+          <li><a class="nav__link" href="#about">Our story</a></li>
+          <li><a class="nav__link" href="#products">Products</a></li>
+          <li><a class="nav__link" href="#why">Why us</a></li>
+          <li><a class="nav__link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a class="cart" href="#products" aria-label="Cart, 0 items">
+          <svg class="icon"><use href="#i-cart"/></svg>
+          <span class="cart__count" id="cartCount">0</span>
+        </a>
+        <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+          <svg class="icon"><use href="#i-menu"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- 2. Hero -->
+    <section class="hero" id="home">
+      <div class="container hero__inner">
+        <div class="hero__copy reveal">
+          <p class="eyebrow">Local food from Timor-Leste</p>
+          <h1 class="hero__title">Grown in Timor&#8209;Leste. <span class="hl">Delivered to you.</span></h1>
+          <p class="hero__text">We buy coffee, rice, corn, honey and spices from farmers across the country and deliver them to your door in Dili.</p>
+          <div class="hero__buttons">
+            <a class="btn btn--primary" href="#products">Shop products <svg class="icon"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn--outline" href="#about">Our story</a>
+          </div>
+          <ul class="badges">
+            <li class="badge">
+              <span class="badge__icon"><svg class="icon"><use href="#i-leaf"/></svg></span>
+              <span><strong>Locally grown</strong><small>From Timorese farms</small></span>
+            </li>
+            <li class="badge">
+              <span class="badge__icon"><svg class="icon"><use href="#i-truck"/></svg></span>
+              <span><strong>Same-day delivery</strong><small>Orders before 12:00</small></span>
+            </li>
+            <li class="badge">
+              <span class="badge__icon"><svg class="icon"><use href="#i-shield"/></svg></span>
+              <span><strong>Checked quality</strong><small>Every batch sorted</small></span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero__visual reveal">
+          <!-- Replace .hero__photo with <img src="assets/images/hero.jpg" alt="..."> when you have a photo -->
+          <div class="hero__photo" role="img" aria-label="Basket of local Timorese produce">
+            <div class="hero__tile hero__tile--coffee"><svg class="icon"><use href="#i-coffee"/></svg><span>Coffee</span></div>
+            <div class="hero__tile hero__tile--rice"><svg class="icon"><use href="#i-grain"/></svg><span>Red rice</span></div>
+            <div class="hero__tile hero__tile--honey"><svg class="icon"><use href="#i-jar"/></svg><span>Honey</span></div>
+            <div class="hero__tile hero__tile--root"><svg class="icon"><use href="#i-root"/></svg><span>Cassava</span></div>
+          </div>
+          <div class="hero__stamp" aria-hidden="true">
+            <span>Eat local<br>Support farmers</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. About us / our story -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="about reveal">
+          <div class="about__media" role="img" aria-label="Farmer in Ermera holding coffee cherries">
+            <!-- Replace with <img src="assets/images/about.jpg" alt="..."> -->
+            <svg class="icon about__media-icon"><use href="#i-users"/></svg>
+            <span>Add a photo of your farmers here</span>
+          </div>
+          <div class="about__copy">
+            <p class="eyebrow">Our story</p>
+            <h2 class="h2">Food from the districts, <span class="hl">sold in the city.</span></h2>
+            <p>Delivery Local Food started in Dili with one question: why is imported food easier to buy than food grown a few hours away? Farmers in Ermera, Baucau, Viqueque and Atauro produce good coffee, rice, corn and honey, but getting it to buyers in the city is hard.</p>
+            <p>We collect from farming groups, sort and pack each batch, and deliver it. Farmers get a fair price paid on pickup. You get fresh local food without going to the market.</p>
+            <a class="btn btn--primary" href="#contact">Work with us <svg class="icon"><use href="#i-arrow"/></svg></a>
+          </div>
+          <ul class="stats">
+            <li><span class="stats__num" data-count="40">0</span><span class="stats__plus">+</span><span class="stats__label">Partner farmers</span></li>
+            <li><span class="stats__num" data-count="8">0</span><span class="stats__plus">+</span><span class="stats__label">Municipalities</span></li>
+            <li><span class="stats__num" data-count="25">0</span><span class="stats__plus">+</span><span class="stats__label">Local products</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Local food collection / products -->
+    <section class="section" id="products">
+      <div class="container">
+        <div class="section__head reveal">
+          <div>
+            <p class="eyebrow">Our products</p>
+            <h2 class="section-title">Local food collection</h2>
+          </div>
+          <div class="filters" role="tablist" aria-label="Filter products">
+            <button class="filter is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button class="filter" data-filter="drinks" role="tab" aria-selected="false">Coffee and tea</button>
+            <button class="filter" data-filter="grains" role="tab" aria-selected="false">Grains and roots</button>
+            <button class="filter" data-filter="pantry" role="tab" aria-selected="false">Pantry</button>
+          </div>
+        </div>
+
+        <div class="products" id="productGrid">
+          <article class="product reveal" data-category="drinks">
+            <div class="product__img product__img--coffee"><svg class="icon"><use href="#i-coffee"/></svg></div>
+            <span class="product__origin">Ermera</span>
+            <h3 class="product__name">Timor Arabica coffee</h3>
+            <p class="product__desc">Washed beans, medium roast. Ground or whole.</p>
+            <p class="product__price">$8.50 <span>/ 250 g</span></p>
+            <button class="btn btn--primary btn--block add-to-cart" data-name="Timor Arabica coffee">Add to cart</button>
+          </article>
+
+          <article class="product reveal" data-category="grains">
+            <div class="product__img product__img--rice"><svg class="icon"><use href="#i-grain"/></svg></div>
+            <span class="product__origin">Baucau</span>
+            <h3 class="product__name">Red rice</h3>
+            <p class="product__desc">Unpolished highland rice. Nutty and firm.</p>
+            <p class="product__price">$3.00 <span>/ kg</span></p>
+            <button class="btn btn--primary btn--block add-to-cart" data-name="Red rice">Add to cart</button>
+          </article>
+
+          <article class="product reveal" data-category="grains">
+            <div class="product__img product__img--corn"><svg class="icon"><use href="#i-grain"/></svg></div>
+            <span class="product__origin">Manufahi</span>
+            <h3 class="product__name">Dried corn (batar)</h3>
+            <p class="product__desc">For batar da'an and porridge. Sun dried.</p>
+            <p class="product__price">$1.50 <span>/ kg</span></p>
+            <button class="btn btn--primary btn--block add-to-cart" data-name="Dried corn">Add to cart</button>
+          </article>
+
+          <article class="product reveal" data-category="pantry">
+            <div class="product__img product__img--honey"><svg class="icon"><use href="#i-jar"/></svg></div>
+            <span class="product__origin">Atauro</span>
+            <h3 class="product__name">Wild forest honey</h3>
+            <p class="product__desc">Raw and unfiltered. Collected by hand.</p>
+            <p class="product__price">$7.00 <span>/ 500 ml</span></p>
+            <button class="btn btn--primary btn--block add-to-cart" data-name="Wild forest honey">Add to cart</button>
+          </article>
+
+          <article class="product reveal" data-category="grains">
+            <div class="product__img product__img--root"><svg class="icon"><use href="#i-root"/></svg></div>
+            <span class="product__origin">Viqueque</span>
+            <h3 class="product__name">Cassava (ai-farina)</h3>
+            <p class="product__desc">Fresh roots, peeled on request.</p>
+            <p class="product__price">$1.00 <span>/ kg</span></p>
+            <button class="btn btn--primary btn--block add-to-cart" data-name="Cassava">Add to cart</button>
+          </article>
+
+          <article class="product reveal" data-category="pantry">
+            <div class="product__img product__img--nut"><svg class="icon"><use href="#i-leaf"/></svg></div>
+            <span class="product__origin">Liquiçá</span>
+            <h3 class="product__name">Candlenut (kami)</h3>
+            <p class="product__desc">Shelled. For sauces and ai-manas.</p>
+            <p class="product__price">$4.00 <span>/ 500 g</span></p>
+            <button class="btn btn--primary btn--block add-to-cart" data-name="Candlenut">Add to cart</button>
+          </article>
+
+          <article class="product reveal" data-category="pantry">
+            <div class="product__img product__img--chili"><svg class="icon"><use href="#i-pepper"/></svg></div>
+            <span class="product__origin">Dili</span>
+            <h3 class="product__name">Ai-manas chili paste</h3>
+            <p class="product__desc">Fresh chili, lime and salt. Made weekly.</p>
+            <p class="product__price">$2.50 <span>/ jar</span></p>
+            <button class="btn btn--primary btn--block add-to-cart" data-name="Ai-manas chili paste">Add to cart</button>
+          </article>
+
+          <article class="product reveal" data-category="pantry">
+            <div class="product__img product__img--fish"><svg class="icon"><use href="#i-fish"/></svg></div>
+            <span class="product__origin">Atauro</span>
+            <h3 class="product__name">Dried fish (ikan maran)</h3>
+            <p class="product__desc">Salted and sun dried by fishing families.</p>
+            <p class="product__price">$5.00 <span>/ 250 g</span></p>
+            <button class="btn btn--primary btn--block add-to-cart" data-name="Dried fish">Add to cart</button>
+          </article>
+
+          <article class="product reveal" data-category="drinks">
+            <div class="product__img product__img--tea"><svg class="icon"><use href="#i-leaf"/></svg></div>
+            <span class="product__origin">Aileu</span>
+            <h3 class="product__name">Moringa leaf tea</h3>
+            <p class="product__desc">Dried moringa (ai-marungu) leaves.</p>
+            <p class="product__price">$3.50 <span>/ 100 g</span></p>
+            <button class="btn btn--primary btn--block add-to-cart" data-name="Moringa leaf tea">Add to cart</button>
+          </article>
+
+          <article class="product reveal" data-category="grains">
+            <div class="product__img product__img--potato"><svg class="icon"><use href="#i-root"/></svg></div>
+            <span class="product__origin">Maubisse</span>
+            <h3 class="product__name">Sweet potato (fehuk midar)</h3>
+            <p class="product__desc">Purple and orange. Picked this week.</p>
+            <p class="product__price">$1.25 <span>/ kg</span></p>
+            <button class="btn btn--primary btn--block add-to-cart" data-name="Sweet potato">Add to cart</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Why choose us -->
+    <section class="section" id="why">
+      <div class="container">
+        <div class="section__head section__head--center reveal">
+          <p class="eyebrow">Why choose us</p>
+          <h2 class="section-title">What you get when you order from us</h2>
+        </div>
+        <ul class="features">
+          <li class="feature reveal">
+            <span class="feature__icon"><svg class="icon"><use href="#i-leaf"/></svg></span>
+            <h3 class="feature__title">Fresh from the farm</h3>
+            <p class="feature__text">Produce is picked up from farmers within days of harvest, not stored for months.</p>
+          </li>
+          <li class="feature reveal">
+            <span class="feature__icon"><svg class="icon"><use href="#i-users"/></svg></span>
+            <h3 class="feature__title">Fair pay for farmers</h3>
+            <p class="feature__text">We agree prices with farming groups before harvest and pay in cash on pickup.</p>
+          </li>
+          <li class="feature reveal">
+            <span class="feature__icon"><svg class="icon"><use href="#i-shield"/></svg></span>
+            <h3 class="feature__title">Sorted and checked</h3>
+            <p class="feature__text">Every batch is cleaned, sorted and packed in Dili before it leaves our store.</p>
+          </li>
+          <li class="feature reveal">
+            <span class="feature__icon"><svg class="icon"><use href="#i-truck"/></svg></span>
+            <h3 class="feature__title">Delivery in Dili</h3>
+            <p class="feature__text">Order before 12:00 for same-day delivery. Free on orders over $25.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 6. Contact / call to action -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact reveal">
+          <div class="contact__info">
+            <p class="eyebrow">Contact us</p>
+            <h2 class="h2">Ready to order? <span class="hl">Send us a message.</span></h2>
+            <p class="contact__text">Tell us what you need and where to deliver. We reply within a few hours, Monday to Saturday.</p>
+            <ul class="contact__list">
+              <li><span class="contact__icon"><svg class="icon"><use href="#i-phone"/></svg></span><a href="tel:+67077000000">+670 7700 0000</a></li>
+              <li><span class="contact__icon"><svg class="icon"><use href="#i-mail"/></svg></span><a href="mailto:hello@deliverylocalfood.tl">hello@deliverylocalfood.tl</a></li>
+              <li><span class="contact__icon"><svg class="icon"><use href="#i-pin"/></svg></span><span>Rua de Comoro, Dili, Timor-Leste</span></li>
+              <li><span class="contact__icon"><svg class="icon"><use href="#i-clock"/></svg></span><span>Mon to Sat, 08:00 to 18:00</span></li>
+            </ul>
+            <a class="btn btn--deal" href="https://wa.me/67077000000" target="_blank" rel="noopener">
+              <svg class="icon"><use href="#i-whatsapp"/></svg> Order on WhatsApp
+            </a>
+          </div>
+
+          <form class="form" id="contactForm" novalidate>
+            <div class="form__row">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" autocomplete="name" required>
+              <span class="form__error" aria-live="polite"></span>
+            </div>
+            <div class="form__row">
+              <label for="phone">Phone or WhatsApp</label>
+              <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="+670" required>
+              <span class="form__error" aria-live="polite"></span>
+            </div>
+            <div class="form__row">
+              <label for="topic">I want to</label>
+              <select id="topic" name="topic">
+                <option>Place an order</option>
+                <option>Ask about a product</option>
+                <option>Sell my produce</option>
+                <option>Order for a business</option>
+              </select>
+            </div>
+            <div class="form__row">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" required></textarea>
+              <span class="form__error" aria-live="polite"></span>
+            </div>
+            <button type="submit" class="btn btn--primary btn--block">Send message <svg class="icon"><use href="#i-arrow"/></svg></button>
+            <p class="form__success" id="formSuccess" role="status" hidden>Thanks. We got your message and will reply soon.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 7. Footer -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a class="logo" href="#home">
+          <span class="logo__mark"><svg class="icon"><use href="#i-basket"/></svg></span>
+          <span class="logo__text">
+            <span class="logo__name">Delivery <em>Local Food</em></span>
+            <span class="logo__tag">From Timor-Leste</span>
+          </span>
+        </a>
+        <p>Local food from Timorese farmers, delivered in Dili.</p>
+        <div class="socials">
+          <a href="#" aria-label="Facebook"><svg class="icon"><use href="#i-facebook"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg class="icon"><use href="#i-instagram"/></svg></a>
+          <a href="https://wa.me/67077000000" aria-label="WhatsApp" target="_blank" rel="noopener"><svg class="icon"><use href="#i-whatsapp"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4 class="footer__title">Quick links</h4>
+        <ul class="footer__links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">Our story</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#why">Why us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer__title">Products</h4>
+        <ul class="footer__links">
+          <li><a href="#products" data-jump="drinks">Coffee and tea</a></li>
+          <li><a href="#products" data-jump="grains">Grains and roots</a></li>
+          <li><a href="#products" data-jump="pantry">Pantry</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer__title">Contact</h4>
+        <ul class="footer__links">
+          <li><a href="tel:+67077000000">+670 7700 0000</a></li>
+          <li><a href="mailto:hello@deliverylocalfood.tl">hello@deliverylocalfood.tl</a></li>
+          <li>Rua de Comoro, Dili</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>&copy; <span id="year">2026</span> Delivery Local Food. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
