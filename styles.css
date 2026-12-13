@@ -164,18 +164,29 @@ button, input, select, textarea { font: inherit; }
   padding: 16px; border-radius: var(--radius-xl);
   background: var(--forest-800); border: 1px solid var(--forest-line);
 }
-.hero__tile {
-  border-radius: var(--radius-lg);
-  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px;
-  color: var(--ink-900); font-weight: 600; font-size: 15px;
-  transition: transform .3s;
+.hero__photo { position: relative; }
+.hero__ribbon {
+  position: absolute; top: -14px; left: 50%; transform: translateX(-50%); z-index: 2;
+  padding: 6px 16px; border-radius: var(--radius-pill);
+  background: var(--lime-400); color: var(--forest-900);
+  font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+  white-space: nowrap;
 }
-.hero__tile:hover { transform: scale(1.03); }
-.hero__tile .icon { width: 56px; height: 56px; stroke-width: 1.2; }
-.hero__tile--coffee { background: linear-gradient(145deg, #E9D8C4, #CDB091); }
-.hero__tile--rice   { background: linear-gradient(145deg, #F2D7CF, #DDA99B); }
-.hero__tile--honey  { background: linear-gradient(145deg, #FBE7AE, #F0C860); }
-.hero__tile--root   { background: linear-gradient(145deg, #E7EFCF, #C5D99A); }
+.hero__tile {
+  position: relative; overflow: hidden; border-radius: var(--radius-lg);
+  background: var(--forest-700);
+}
+.hero__tile img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s; }
+.hero__tile:hover img { transform: scale(1.06); }
+.hero__tile-label {
+  position: absolute; left: 0; right: 0; bottom: 0;
+  display: flex; justify-content: space-between; align-items: baseline; gap: 8px;
+  padding: 28px 14px 12px;
+  background: linear-gradient(transparent, rgba(15, 42, 18, 0.92));
+  color: var(--white); font-size: 15px; line-height: 20px;
+}
+.hero__tile-label strong { font-weight: 600; }
+.hero__tile-label span { font-weight: 700; color: var(--lime-400); }
 
 .hero__stamp {
   position: absolute; left: -28px; bottom: -24px;
@@ -230,6 +241,13 @@ button, input, select, textarea { font: inherit; }
 .product__img {
   aspect-ratio: 4 / 3; border-radius: 12px; margin-bottom: 14px;
   overflow: hidden; background: #E9E3D3;
+}
+.product__img { position: relative; }
+.product__badge {
+  position: absolute; top: 10px; left: 10px; z-index: 1;
+  padding: 4px 10px; border-radius: var(--radius-pill);
+  background: var(--lime-400); color: var(--forest-900);
+  font-size: 12px; line-height: 16px; font-weight: 700;
 }
 .product__img img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s; }
 .product:hover .product__img img { transform: scale(1.04); }
