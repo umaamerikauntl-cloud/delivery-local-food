@@ -152,103 +152,55 @@
             <p class="eyebrow">Our products</p>
             <h2 class="section-title">Local food collection</h2>
           </div>
-          <div class="filters" role="tablist" aria-label="Filter products">
-            <button class="filter is-active" data-filter="all" role="tab" aria-selected="true">All</button>
-            <button class="filter" data-filter="drinks" role="tab" aria-selected="false">Coffee and tea</button>
-            <button class="filter" data-filter="grains" role="tab" aria-selected="false">Grains and roots</button>
-            <button class="filter" data-filter="pantry" role="tab" aria-selected="false">Pantry</button>
-          </div>
         </div>
 
         <div class="products" id="productGrid">
-          <article class="product reveal" data-category="drinks">
-            <div class="product__img product__img--coffee"><svg class="icon"><use href="#i-coffee"/></svg></div>
-            <span class="product__origin">Ermera</span>
-            <h3 class="product__name">Timor Arabica coffee</h3>
-            <p class="product__desc">Washed beans, medium roast. Ground or whole.</p>
-            <p class="product__price">$8.50 <span>/ 250 g</span></p>
-            <button class="btn btn--primary btn--block add-to-cart" data-name="Timor Arabica coffee">Add to cart</button>
+          <article class="product reveal">
+            <div class="product__img"><img style="object-position: center 55%" src="assets/images/rotok.png" alt="Red rice porridge with green vegetables in a pot" loading="lazy"></div>
+            <h3 class="product__name">Rotok</h3>
+            <p class="product__desc">Red rice porridge with greens.</p>
+            <p class="product__price">$2.50 <span>/ portion</span></p>
+            <button class="btn btn--primary btn--block add-to-cart" data-name="Rotok">Add to cart</button>
           </article>
 
-          <article class="product reveal" data-category="grains">
-            <div class="product__img product__img--rice"><svg class="icon"><use href="#i-grain"/></svg></div>
-            <span class="product__origin">Baucau</span>
-            <h3 class="product__name">Red rice</h3>
-            <p class="product__desc">Unpolished highland rice. Nutty and firm.</p>
-            <p class="product__price">$3.00 <span>/ kg</span></p>
-            <button class="btn btn--primary btn--block add-to-cart" data-name="Red rice">Add to cart</button>
+          <article class="product reveal">
+            <div class="product__img"><img style="object-position: center 25%" src="assets/images/tukir.png" alt="Meat and herbs cooked in bamboo tubes" loading="lazy"></div>
+            <h3 class="product__name">Tukir</h3>
+            <p class="product__desc">Meat with herbs, cooked in bamboo.</p>
+            <p class="product__price">$3.00 <span>/ portion</span></p>
+            <button class="btn btn--primary btn--block add-to-cart" data-name="Tukir">Add to cart</button>
           </article>
 
-          <article class="product reveal" data-category="grains">
-            <div class="product__img product__img--corn"><svg class="icon"><use href="#i-grain"/></svg></div>
-            <span class="product__origin">Manufahi</span>
-            <h3 class="product__name">Dried corn (batar)</h3>
-            <p class="product__desc">For batar da'an and porridge. Sun dried.</p>
-            <p class="product__price">$1.50 <span>/ kg</span></p>
-            <button class="btn btn--primary btn--block add-to-cart" data-name="Dried corn">Add to cart</button>
+          <article class="product reveal">
+            <div class="product__img"><img src="assets/images/batar-daan.png" alt="Bowl of corn, red bean and pumpkin stew" loading="lazy"></div>
+            <h3 class="product__name">Batar daan</h3>
+            <p class="product__desc">Corn, red beans and pumpkin stew.</p>
+            <p class="product__price">$2.50 <span>/ portion</span></p>
+            <button class="btn btn--primary btn--block add-to-cart" data-name="Batar daan">Add to cart</button>
           </article>
 
-          <article class="product reveal" data-category="pantry">
-            <div class="product__img product__img--honey"><svg class="icon"><use href="#i-jar"/></svg></div>
-            <span class="product__origin">Atauro</span>
-            <h3 class="product__name">Wild forest honey</h3>
-            <p class="product__desc">Raw and unfiltered. Collected by hand.</p>
-            <p class="product__price">$7.00 <span>/ 500 ml</span></p>
-            <button class="btn btn--primary btn--block add-to-cart" data-name="Wild forest honey">Add to cart</button>
+          <article class="product reveal">
+            <div class="product__img"><img src="assets/images/akar.png" alt="Rolled and folded sago bread on two plates" loading="lazy"></div>
+            <h3 class="product__name">Akar</h3>
+            <p class="product__desc">Flat bread made from sago palm.</p>
+            <p class="product__price">$2.75 <span>/ portion</span></p>
+            <button class="btn btn--primary btn--block add-to-cart" data-name="Akar">Add to cart</button>
           </article>
 
-          <article class="product reveal" data-category="grains">
-            <div class="product__img product__img--root"><svg class="icon"><use href="#i-root"/></svg></div>
-            <span class="product__origin">Viqueque</span>
-            <h3 class="product__name">Cassava (ai-farina)</h3>
-            <p class="product__desc">Fresh roots, peeled on request.</p>
-            <p class="product__price">$1.00 <span>/ kg</span></p>
-            <button class="btn btn--primary btn--block add-to-cart" data-name="Cassava">Add to cart</button>
+          <article class="product reveal">
+            <div class="product__img"><img src="assets/images/ai-dila-bafa.png" alt="Plate of stir-fried green papaya strips" loading="lazy"></div>
+            <h3 class="product__name">Ai-Dila bafa</h3>
+            <p class="product__desc">Stir-fried green papaya.</p>
+            <p class="product__price">$2.50 <span>/ portion</span></p>
+            <button class="btn btn--primary btn--block add-to-cart" data-name="Ai-Dila bafa">Add to cart</button>
           </article>
 
-          <article class="product reveal" data-category="pantry">
-            <div class="product__img product__img--nut"><svg class="icon"><use href="#i-leaf"/></svg></div>
-            <span class="product__origin">Liquiçá</span>
-            <h3 class="product__name">Candlenut (kami)</h3>
-            <p class="product__desc">Shelled. For sauces and ai-manas.</p>
-            <p class="product__price">$4.00 <span>/ 500 g</span></p>
-            <button class="btn btn--primary btn--block add-to-cart" data-name="Candlenut">Add to cart</button>
-          </article>
-
-          <article class="product reveal" data-category="pantry">
-            <div class="product__img product__img--chili"><svg class="icon"><use href="#i-pepper"/></svg></div>
-            <span class="product__origin">Dili</span>
-            <h3 class="product__name">Ai-manas chili paste</h3>
-            <p class="product__desc">Fresh chili, lime and salt. Made weekly.</p>
-            <p class="product__price">$2.50 <span>/ jar</span></p>
-            <button class="btn btn--primary btn--block add-to-cart" data-name="Ai-manas chili paste">Add to cart</button>
-          </article>
-
-          <article class="product reveal" data-category="pantry">
-            <div class="product__img product__img--fish"><svg class="icon"><use href="#i-fish"/></svg></div>
-            <span class="product__origin">Atauro</span>
-            <h3 class="product__name">Dried fish (ikan maran)</h3>
-            <p class="product__desc">Salted and sun dried by fishing families.</p>
-            <p class="product__price">$5.00 <span>/ 250 g</span></p>
-            <button class="btn btn--primary btn--block add-to-cart" data-name="Dried fish">Add to cart</button>
-          </article>
-
-          <article class="product reveal" data-category="drinks">
-            <div class="product__img product__img--tea"><svg class="icon"><use href="#i-leaf"/></svg></div>
-            <span class="product__origin">Aileu</span>
-            <h3 class="product__name">Moringa leaf tea</h3>
-            <p class="product__desc">Dried moringa (ai-marungu) leaves.</p>
-            <p class="product__price">$3.50 <span>/ 100 g</span></p>
-            <button class="btn btn--primary btn--block add-to-cart" data-name="Moringa leaf tea">Add to cart</button>
-          </article>
-
-          <article class="product reveal" data-category="grains">
-            <div class="product__img product__img--potato"><svg class="icon"><use href="#i-root"/></svg></div>
-            <span class="product__origin">Maubisse</span>
-            <h3 class="product__name">Sweet potato (fehuk midar)</h3>
-            <p class="product__desc">Purple and orange. Picked this week.</p>
-            <p class="product__price">$1.25 <span>/ kg</span></p>
-            <button class="btn btn--primary btn--block add-to-cart" data-name="Sweet potato">Add to cart</button>
+          <article class="product reveal">
+            <div class="product__img"><img src="assets/images/ikan-saboko.png" alt="Grilled fish with chili on a banana leaf with dipping sauce" loading="lazy"></div>
+            <h3 class="product__name">Ikan Saboko</h3>
+            <p class="product__desc">Grilled fish with chili and herbs.</p>
+            <p class="product__price">$3.00 <span>/ portion</span></p>
+            <button class="btn btn--primary btn--block add-to-cart" data-name="Ikan Saboko">Add to cart</button>
           </article>
         </div>
       </div>
@@ -368,9 +320,10 @@
       <div>
         <h4 class="footer__title">Products</h4>
         <ul class="footer__links">
-          <li><a href="#products" data-jump="drinks">Coffee and tea</a></li>
-          <li><a href="#products" data-jump="grains">Grains and roots</a></li>
-          <li><a href="#products" data-jump="pantry">Pantry</a></li>
+          <li><a href="#products">Rotok</a></li>
+          <li><a href="#products">Tukir</a></li>
+          <li><a href="#products">Batar daan</a></li>
+          <li><a href="#products">Akar</a></li>
         </ul>
       </div>
       <div>

@@ -66,26 +66,6 @@
   }, { threshold: 0.6 });
   document.querySelectorAll("[data-count]").forEach((el) => counter.observe(el));
 
-  // Product filters
-  const filters = document.querySelectorAll(".filter");
-  const products = document.querySelectorAll(".product");
-  const applyFilter = (value) => {
-    filters.forEach((btn) => {
-      const active = btn.dataset.filter === value;
-      btn.classList.toggle("is-active", active);
-      btn.setAttribute("aria-selected", String(active));
-    });
-    products.forEach((card) => {
-      const show = value === "all" || card.dataset.category === value;
-      card.classList.toggle("is-hidden", !show);
-      if (show) card.classList.add("is-visible");
-    });
-  };
-  filters.forEach((btn) => btn.addEventListener("click", () => applyFilter(btn.dataset.filter)));
-  document.querySelectorAll("[data-jump]").forEach((link) =>
-    link.addEventListener("click", () => applyFilter(link.dataset.jump))
-  );
-
   // Toast
   const toast = document.getElementById("toast");
   let toastTimer;
